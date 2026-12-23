@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dusk Race ’86</title>
+<meta name="claude:search" content="A retro 80s arcade racing game played in the browser. Steer a red sports car down a winding synthwave highway, dodge traffic, jump streams from ramps, drive through bonus gates, avoid oil slicks to metal synthwave music and reach checkpoints before the clock runs out. Smooth neon graphics with keyboard, touch and gamepad controls.">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" width="960" height="600" aria-label="Racing game"></canvas>
+<div id="pad">
+<button data-k="left" aria-label="Steer left">◀</button>
+<button data-k="right" aria-label="Steer right">▶</button>
+<button data-k="down">Brake</button>
+<button data-k="up">Gas</button>
+<button id="snd" aria-label="Sound on or off" style="flex:.5">♪</button>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Peux-tu faire les modifications suivantes ?
+- A l'augmentation et réduction du nombre de files, faire en sorte que la transition des délimitateurs de file soit fluide et non abrupte
