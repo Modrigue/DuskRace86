@@ -1,0 +1,8 @@
+:root{--bg:#160b2e;--ink:#ffe9c7;--pink:#ff3d8b;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);display:flex;flex-direction:column;font:10px "Press Start 2P",monospace;user-select:none;-webkit-user-select:none;overflow:hidden}
+canvas{flex:1;min-height:0;width:100%;object-fit:contain;touch-action:none}
+#pad{display:flex;gap:8px;padding:8px}
+button{flex:1;font:inherit;height:58px;background:transparent;color:var(--ink);border:3px solid var(--pink);touch-action:none}
+button:active{background:var(--pink);color:var(--bg)}
+@media (hover:hover) and (pointer:fine){#pad{display:none}}
